@@ -1,5 +1,5 @@
 {
-  "updated": "2 Dec 2026",
+  "updated": "7 Dec 2026",
   "platforms": [
     {
       "id": "invoice-ios",
@@ -93,7 +93,7 @@
           },
           "invoice-android": {
             "state": "done",
-            "note": "Live on Google Play, UK only."
+            "note": "Live on Google Play, UK only. A listing update (feature graphic and trip limits) was sent for review on 6 Dec; those changes are not yet public."
           }
         },
         {
@@ -231,7 +231,7 @@
           },
           "miles-android": {
             "state": "done",
-            "note": "Play Internal 1.0 (13) completed (confirmed 12 Nov). 1.0 (14) is built and has not been uploaded. Pixel last confirmed 1.0 (12) on 4 Nov, with the street map."
+            "note": "Play Internal 1.0 (14) completed (uploaded 2 Dec). Pixel last confirmed 1.0 (12) on 4 Nov, with the street map."
           }
         },
         {
